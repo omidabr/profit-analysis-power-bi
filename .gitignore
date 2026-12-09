@@ -1,0 +1,10 @@
+~$*
+*.pbix
+*.xlsx
+*.csv
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData
